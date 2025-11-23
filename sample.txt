@@ -1,0 +1,7 @@
+so the system kinda works but sometimes fails when uploading files. The pipeline
+hangs after step 3 (I think??). Logs don’t show anything except “processing…”.
+We NEED to fix this before Monday. Also the API is returning weird status codes
+like 207 and sometimes 499??
+
+There are also issues with the token bucket limits which nobody documented.
+Someone should REALLY write docs for this because onboarding new people is a mess.
